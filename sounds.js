@@ -181,5 +181,37 @@ window.DIGGZVIBEZ_RECORDINGS = Object.freeze({
     "reviewed": "2026-12-01",
     "distribution": "self-hosted, original Blanket audio bytes",
     "processing": "Runtime mono downmix, normalization, loop crossfade or trigger envelopes, optional playback rate change, truncation to 90 seconds"
+  },
+  "blanket-city": {
+    "name": "New York street ambience",
+    "type": "city",
+    "url": "assets/sounds/blanket/city.ogg",
+    "page": "https://freesound.org/people/gezortenplotz/sounds/44796/",
+    "author": "gezortenplotz",
+    "editor": "Porrumentzio",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "title": "NYC_street leve02l.wav",
+    "upstream": "https://github.com/rafaelmardojai/blanket/blob/master/SOUNDS_LICENSING.md",
+    "upstreamBlob": "e73d1bf8f4a315d11c198ef1c1bf75512899ac77",
+    "reviewed": "2026-12-01",
+    "distribution": "self-hosted, original Blanket audio bytes",
+    "processing": "Runtime mono downmix, normalization, loop crossfade or trigger envelopes, optional playback rate change, truncation to 90 seconds"
+  },
+  "blanket-train": {
+    "name": "Tokyo · Yamanote Line trains",
+    "type": "sample",
+    "url": "assets/sounds/blanket/train.ogg",
+    "page": "https://freesound.org/people/SDLx/sounds/259988/",
+    "author": "SDLx",
+    "editor": "",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "title": "Trains of the Yamanote Line",
+    "upstream": "https://github.com/rafaelmardojai/blanket/blob/master/SOUNDS_LICENSING.md",
+    "upstreamBlob": "87ea7f1774fd3dc6f3f180c4360cf10db4d11f12",
+    "reviewed": "2026-12-01",
+    "distribution": "self-hosted, original Blanket audio bytes",
+    "processing": "Runtime mono downmix, normalization, loop crossfade or trigger envelopes, optional playback rate change, truncation to 90 seconds"
   }
 });

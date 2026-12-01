@@ -2,7 +2,7 @@
 
 **Spatial soundscapes. Sacred frequencies. Binaural audio.**
 
-Version 0.3.1 — a browser-based spatial audio workstation from Diggz.
+Version 0.3.2 — a browser-based spatial audio workstation from Diggz.
 
 ## Features
 
@@ -73,3 +73,10 @@ Five audio assets from Blanket, verified against original source declarations an
 - [Wind blowing in a field in Texas, USA](https://freesound.org/people/felix.blume/sounds/217506/) — felix.blume; edited by Porrumentzio; CC0 1.0 ([license](https://creativecommons.org/publicdomain/zero/1.0/)); source [Blanket credits](https://github.com/rafaelmardojai/blanket/blob/master/SOUNDS_LICENSING.md); blob `349b7d398194e60e60629b8952fadf2b54b64fd9`.
 
 Only CC0, public-domain dedication and explicitly reviewed CC BY recordings are approved by default. No NC, ND, unclear standalone-redistribution licenses or AI-generated library samples without permission. Other candidate libraries remain unimported until specific assets and license/performer terms are verified.
+
+## v0.3.2 — city and transit recordings
+
+- [NYC_street leve02l.wav](https://freesound.org/people/gezortenplotz/sounds/44796/) — gezortenplotz; edited by Porrumentzio; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); [Blanket credits](https://github.com/rafaelmardojai/blanket/blob/master/SOUNDS_LICENSING.md); blob `e73d1bf8f4a315d11c198ef1c1bf75512899ac77`.
+- [Trains of the Yamanote Line](https://freesound.org/people/SDLx/sounds/259988/) — SDLx; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); [Blanket credits](https://github.com/rafaelmardojai/blanket/blob/master/SOUNDS_LICENSING.md); blob `87ea7f1774fd3dc6f3f180c4360cf10db4d11f12`.
+
+The thunderstorm candidate by digifishmusic remains excluded because its creator's profile specifies additional rehosting and contact conditions. No permission has been obtained. The asset-specific license policy remains unchanged.
