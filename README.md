@@ -2,7 +2,7 @@
 
 **Spatial soundscapes. Sacred frequencies. Binaural audio.**
 
-Version 0.1.0 — a browser-based spatial audio workstation from Diggz.
+Version 0.3.0 — a browser-based spatial audio workstation from Diggz.
 
 ## Features
 
@@ -46,3 +46,18 @@ Authentic licensed sound packs, multiple binaural generators, audio imports, WAV
 - [Walk in the rainforest](https://commons.wikimedia.org/wiki/File:Walk_in_the_rainforest.ogg) — ezwa, public domain.
 
 Runtime adaptations: mono downmix, normalization, crossfaded looping, optional speed change and truncation to 90 seconds. No endorsement implied.
+
+## v0.3 — recorded soundscapes
+
+- Manual one-shot and randomized recording playback, with average interval and jitter controls.
+- Three new recorded presets: Coastal Sanctuary, Temple Bells, Gregorian Sanctuary.
+- Apple devices try MP3 transcodes before original formats. Actual playback depends on browser/network support.
+
+### Additional recording credits
+
+- [SingingBowl1.ogg](https://commons.wikimedia.org/wiki/File:SingingBowl1.ogg) and [SingingBowl2.ogg](https://commons.wikimedia.org/wiki/File:SingingBowl2.ogg) — BambooBeast, public domain.
+- [Gong or bell vibrant (short)](https://commons.wikimedia.org/wiki/File:Gong_or_bell_vibrant_(short).ogg) — PDSounds contributor, shortened by Ocaasi, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Oceanwavescrushing.ogg](https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg) — Luftrum, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- [Water on Rocks.ogg](https://commons.wikimedia.org/wiki/File:Water_on_Rocks.ogg) — Dsw4, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+Runtime adaptations remain mono downmix, normalization, optional speed change, truncation and crossfading. One-shot playback applies short attack/release envelopes.
