@@ -29,3 +29,20 @@ Choirs, chant-like sounds and environmental textures are synthetic approximation
 ## Roadmap
 
 Authentic licensed sound packs, multiple binaural generators, audio imports, WAV/stem rendering, time-based automation, customizable panels, immersive visualization and MIDI performance controls.
+
+## v0.2 — hybrid audio engine
+
+- Import audio as a spatial layer or attach it to an existing synthesized layer.
+- Synthesized, recorded and hybrid modes; equal-power blend, adjustable playback speed, and loop crossfade.
+- Local files are stored in IndexedDB when available. Session JSON references them; it does not embed audio. Files must be reattached on another device.
+- Import limit: 30 MiB per file; playback uses up to the first 90 seconds, downmixed to mono for spatial rendering and normalized. Decoding occurs on demand.
+- Starter recordings are fetched from Wikimedia Commons when selected. Network availability and browser codec support are required; supported synth layers fall back to synthesis if loading fails.
+
+### Recording credits
+
+- [The sound of a singing bowl](https://commons.wikimedia.org/wiki/File:The_sound_of_a_singing_bowl.wav) — Valera N. Trubin, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Johannes hymn, Gregorian chant](https://commons.wikimedia.org/wiki/File:Johannes.Hymnus.ogg) — Membeth, public domain.
+- [Rain, thunder and birds](https://commons.wikimedia.org/wiki/File:Rain_thunder_and_birds.ogg) — ezwa, public domain.
+- [Walk in the rainforest](https://commons.wikimedia.org/wiki/File:Walk_in_the_rainforest.ogg) — ezwa, public domain.
+
+Runtime adaptations: mono downmix, normalization, crossfaded looping, optional speed change and truncation to 90 seconds. No endorsement implied.
